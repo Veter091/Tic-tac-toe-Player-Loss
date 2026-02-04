@@ -3,9 +3,104 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Tic-Tac-Toe: TAKES THE ROUND</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <main class="content">
+        <section class="start-game container">
+            <div class="start-game-head">
+                <div class="start-game-icon">
+                    <img src="./icons/cross.svg" alt="Cross" class="start-game-icon1" width="32" height="32" loading="lazy">
+                    <img src="./icons/zero.svg" alt="Zero" class="start-game-icon2" width="32" height="32" loading="lazy">
+                </div>
+                <div class="start-game-side">
+                    <img src="./images/Cross-alternate.svg" alt="Cross-alternate" class="start-game-image" width="20" height="20" loading="lazy">
+                    TURN
+                </div>
+                <div class="start-game-return">
+                    <button class="return" type="button">
+                        <img src="./images/Return.svg" alt="Return" class="button-image" width="20" height="20" loading="lazy">
+                    </button>
+                </div>
+            </div>
+            <div class="start-game-body">
+                <div class="start-game-field">
+                    <div class="start-game-item">
+                        <img src="./images/Cross.svg" alt="Cross" class="start-game-cross" width="64" height="64" loading="lazy">
+                    </div>
+                </div>
+                <div class="start-game-field">
+                    <div class="start-game-item">
+                        <img src="./images/Cross.svg" alt="Cross" class="start-game-cross" width="64" height="64" loading="lazy">
+                    </div>
+                </div>
+                <div class="start-game-field">
+                   <div class="start-game-item">
+                        <img src="./images/Cross.svg" alt="Cross" class="start-game-cross" width="64" height="64" loading="lazy">
+                    </div>
+                </div>
+                <div class="start-game-field">
+                    <div class="start-game-item">
+                        
+                    </div>
+                </div>
+                <div class="start-game-field">
+                    <div class="start-game-item">
+                        <img src="./images/Zero.svg" alt="Cross" class="start-game-zero" width="64" height="64" loading="lazy">
+                    </div>
+                </div>
+                <div class="start-game-field">
+                    <div class="start-game-item">
+                      
+                    </div>
+                </div>
+                <div class="start-game-field">
+                    <div class="start-game-item">
+                      
+                    </div>
+                </div>
+                <div class="start-game-field">
+                    <div class="start-game-item">
+                        
+                    </div>
+                </div>
+                <div class="start-game-field">
+                    <div class="start-game-item">
+                        <img src="./images/Zero.svg" alt="Cross" class="start-game-zero" width="64" height="64" loading="lazy">
+                    </div>
+                </div>
+            </div>
+            <div class="start-game-foot">
+                <div class="start-game-point">
+                    X (YOU) <span class="start-game-span">14</span>
+                </div>
+                <div class="start-game-point">
+                    TIES <span class="start-game-span">32</span>
+                </div>
+                <div class="start-game-point">
+                    O (CPU) <span class="start-game-span">11</span>
+                </div>
+            </div>
+        </section>
+        <section class="win-game">
+            <div class="win-game-head">
+                PLAYER 1 WINS!
+            </div>
+            <div class="win-game-body">
+                <img src="./images/Zero.svg" alt="Zero-win" class="win-game-img" width="64" height="64" loading="lazy">
+                TAKES THE ROUND
+            </div>
+            <div class="win-game-foot">
+                <button class="win-game-button button-quit" type="button">
+                    QUIT
+                </button>
+                <button class="win-game-button button-next" type="button">
+                    NEXT ROUND
+                </button>
+            </div>
+        </section>
+    </main>
     
 </body>
 </html>
